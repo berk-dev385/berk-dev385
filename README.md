@@ -61,4 +61,4 @@ Beni en çok ilgilendiren şey, gerçek dünya kısıtlamaları ile net dijital 
 
 *Intelligence is nothing without control.*
 
-[Email](mailto:berk.mustafa@outlook.de) · [GitHub](https://github.com/berk-dev385)
+
