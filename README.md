@@ -6,9 +6,6 @@
 
 **Operations · Digitalisierung · Software**
 
-![Standort](https://img.shields.io/badge/Leverkusen-Deutschland-1f2937?style=flat-square)
-![Fokus](https://img.shields.io/badge/Fokus-Operations%20%C3%97%20Software-0b6e4f?style=flat-square)
-
 [![E-Mail](https://img.shields.io/badge/E--Mail-berk.mustafa%40outlook.de-374151?style=for-the-badge)](mailto:berk.mustafa@outlook.de)
 
 </div>
