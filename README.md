@@ -1,64 +1,213 @@
-<picture><source media="(max-width: 600px)" srcset="assets/hero-mobile.webp"><img src="assets/VISIT-FRONT.png" alt="Mustafa Berk — operational depth, systems thinking and digital structure. BERK wolf logo above an interconnected logistics, aviation and transport landscape." width="100%"></picture>
-EN
-### A different vantage point on systems
+<div align="center">
 
-I see technology through the realities it has to serve. **For more than two decades, my work has moved between retail, hospitality, logistics, supply chain and aviation-related operations** — including settings where reliability, discretion and precise coordination are essential.
+<img src="assets/VISIT-FRONT.png" alt="Mustafa Berk – BERK wolf logo above a connected landscape of logistics, aviation and transport" width="100%">
 
-These environments taught me to look beyond isolated tasks. A decision at one point of a system changes the workload, risk, timing and experience somewhere else. Understanding those dependencies — human, physical, commercial and technical — is the starting point of how I think.
+# Mustafa Berk
 
-### How I approach complexity
+**Operations · Digitalisierung · Software**
 
-I have worked on operational transformations, built and stabilised processes and carried responsibility for teams of up to **140 people**. That experience shapes the questions I ask before discussing a solution:
+![Standort](https://img.shields.io/badge/Leverkusen-Deutschland-1f2937?style=flat-square)
+![Fokus](https://img.shields.io/badge/Fokus-Operations%20%C3%97%20Software-0b6e4f?style=flat-square)
 
-**What happens in reality? What depends on what? Where does friction emerge? Which controls make the result repeatable?**
+[![E-Mail](https://img.shields.io/badge/E--Mail-berk.mustafa%40outlook.de-374151?style=for-the-badge)](mailto:berk.mustafa@outlook.de)
 
-The same thinking now informs my own digital concepts: structured scheduling and capacity allocation, operational workflows, information flows, traceability and practical decision support. The goal is not technology for its own sake, but systems people can understand, operate and improve.
+</div>
 
-### Where operations meet software
+<details open>
+<summary><b>🇩🇪 Deutsch</b></summary>
 
-I am adding hands-on software engineering to this operational foundation. My current work includes **HTML, CSS, JavaScript and Git**; my full-stack learning extends across **Angular, React, TypeScript, Python, Django, APIs and data-driven applications**. This is an active development journey — not a claim that every technology is already mastered.
+<br>
 
-What interests me most is the connection between **real-world constraints** and **clear digital architecture**: translating operational behaviour into interfaces, rules and workflows that remain usable when complexity increases.
+**Operations trifft Software.**
+Über 20 Jahre Verantwortung für Betrieb, Prozesse und Kundengeschäft in Logistik, Supply Chain und Luftfahrt – jetzt mit eigener technischer Umsetzung.
 
-----
-DE
-### Ein anderer Blickwinkel auf Systeme
+## Auf einen Blick
 
-Ich sehe Technologie durch die Realitäten, denen sie dienen muss. Seit mehr als zwei Jahrzehnten bewegt sich meine Arbeit zwischen Einzelhandel, Gastgewerbe, Logistik, Lieferkette und luftfahrtbezogenen Betrieben – einschließlich Umgebungen, in denen Zuverlässigkeit, Diskretion und präzise Koordination unerlässlich sind.
+| | |
+|---|---|
+| **Schwerpunkt** | Operations, Supply Chain und Aviation – an der Schnittstelle zu Software und Prozessautomatisierung |
+| **Verantwortung** | Bereichs- und Kundengeschäft · Kennzahlen, Budget und Kapazitäten · Prozess-Ownership · Transformationen und Systemeinführungen |
+| **Branchen** | Automotive · Consumer Products · Aviation · Handel · Gastgewerbe |
+| **Systeme** | SAP · AS400 · Navision · MOBISYS · Airport Manager |
+| **Sprachen** | Deutsch · Englisch · Türkisch |
 
-Diese Umgebungen haben mich gelehrt, über isolierte Aufgaben hinauszublicken. Eine Entscheidung an einer Stelle eines Systems verändert Arbeitsbelastung, Risiko, Timing und Erfahrung an einer anderen Stelle. Das Verständnis dieser Abhängigkeiten – menschlich, physisch, kommerziell und technisch – ist der Ausgangspunkt meines Denkens.
+## Mein Ansatz
 
-Wie ich Komplexität angehe
-Ich habe an betrieblichen Transformationen gearbeitet, Prozesse aufgebaut und stabilisiert und Verantwortung für Teams von bis zu 140 Personen getragen. Diese Erfahrung prägt die Fragen, die ich stelle, bevor ich über eine Lösung diskutiere:
+Ich betrachte einen Betrieb als zusammenhängendes System: Eine Entscheidung an einer Stelle verändert Last, Risiko und Timing an einer anderen. Meine Aufgabe war es immer, diese Zusammenhänge zu steuern – Kundengeschäft, Prozesse, Kennzahlen, Budget und Qualität eines Bereichs in Einklang zu bringen und ihn nachhaltig weiterzuentwickeln.
 
-Was passiert in der Realität? Was hängt von was ab? Wo entsteht Reibung? Welche Kontrollen machen das Ergebnis wiederholbar?
+Vier Fragen stelle ich, bevor ich eine Lösung festlege:
 
-Dasselbe Denken prägt nun meine eigenen digitalen Konzepte: strukturierte Terminplanung und Kapazitätszuweisung, betriebliche Arbeitsabläufe, Informationsflüsse, Rückverfolgbarkeit und praktische Entscheidungsunterstützung. Das Ziel ist nicht Technologie um ihrer selbst willen, sondern Systeme, die Menschen verstehen, bedienen und verbessern können.
+> **Was passiert in der Realität?**
+> **Was hängt wovon ab?**
+> **Wo entsteht Reibung?**
+> **Welche Kontrollen machen das Ergebnis wiederholbar?**
 
-Wo Betrieb auf Software trifft
-Ich ergänze diese operative Grundlage durch praktische Softwareentwicklung. Meine aktuelle Arbeit umfasst HTML, CSS, JavaScript und Git; mein Full-Stack-Lernen erstreckt sich über Angular, React, TypeScript, Python, Django, APIs und datengesteuerte Anwendungen. Dies ist eine aktive Entwicklungsreise – keine Behauptung, dass jede Technologie bereits beherrscht wird.
+Technologie ist für mich ein Mittel zur Steuerbarkeit: Sie macht Prozesse transparent, messbar und wiederholbar. Deshalb baue ich die technische Seite jetzt selbst.
 
-Am meisten interessiert mich die Verbindung zwischen realen Einschränkungen und klarer digitaler Architektur: die Übersetzung operativen Verhaltens in Schnittstellen, Regeln und Arbeitsabläufe, die bei zunehmender Komplexität nutzbar bleiben.
+## Tech-Stack
 
-----
-TR
-### Sistemlere farklı bir bakış açısı
-Teknolojiyi, hizmet etmek zorunda olduğu gerçeklikler üzerinden görüyorum. Yirmi yılı aşkın süredir çalışmalarım perakende, konaklama, lojistik, tedarik zinciri ve havacılıkla ilgili operasyonlar arasında geçti — güvenilirliğin, gizliliğin ve hassas koordinasyonun vazgeçilmez olduğu ortamlar dahil.
+**Projektbezogen im Einsatz**
 
-Bu ortamlar bana izole görevlerin ötesine bakmayı öğretti. Bir sistemin bir noktasındaki karar, başka bir noktadaki iş yükünü, riski, zamanlamayı ve deneyimi değiştirir. Bu bağımlılıkları — insani, fiziksel, ticari ve teknik — anlamak, düşünme biçimimin başlangıç noktasıdır.
+![HTML, CSS, JavaScript, TypeScript, Python, PowerShell, Git, GitHub](https://skillicons.dev/icons?i=html,css,js,ts,py,powershell,git,github)
 
-Karmaşıklığa nasıl yaklaşıyorum
-Operasyonel dönüşümler üzerinde çalıştım, süreçler kurdum ve stabilize ettim ve 140 kişiye kadar ekiplerin sorumluluğunu üstlendim. Bu deneyim, bir çözümü tartışmadan önce sorduğum soruları şekillendiriyor:
+Dazu: SQL sowie API-, Cloud- und Datenbankarchitekturen
 
-Gerçekte ne oluyor? Ne neye bağlı? Sürtünme nerede ortaya çıkıyor? Hangi kontroller sonucu tekrarlanabilir kılıyor?
+**Im Aufbau**
 
-Aynı düşünce artık kendi dijital konseptlerimi de yönlendiriyor: yapılandırılmış zamanlama ve kapasite tahsisi, operasyonel iş akışları, bilgi akışları, izlenebilirlik ve pratik karar desteği. Amaç, teknolojinin kendi başına bir amaç olması değil, insanların anlayabileceği, işletebileceği ve geliştirebileceği sistemlerdir.
+![Angular, React, Django](https://skillicons.dev/icons?i=angular,react,django)
 
-Operasyonun yazılımla buluştuğu yer
-Bu operasyonel temele uygulamalı yazılım mühendisliği ekliyorum. Mevcut çalışmalarım HTML, CSS, JavaScript ve Git'i kapsıyor; full-stack öğrenimim Angular, React, TypeScript, Python, Django, API'ler ve veri odaklı uygulamalar boyunca uzanıyor. Bu aktif bir gelişim yolculuğu — her teknolojinin zaten ustalaşıldığı iddiası değil.
+## Projekte
 
-Beni en çok ilgilendiren şey, gerçek dünya kısıtlamaları ile net dijital mimari arasındaki bağlantı: operasyonel davranışı, karmaşıklık arttığında bile kullanılabilir kalan arayüzlere, kurallara ve iş akışlarına dönüştürmek.
+| Projekt | Worum es geht | Tech |
+|---|---|---|
+| [**Pokédex**](https://github.com/berk-dev385/Pokedex) | Frontend-Projekt aus meiner Weiterbildung: Pokédex-Webapp | JavaScript |
+
+<!-- Pokédex-Beschreibung bei Bedarf anpassen; Live-Demo-Link ergänzen, sobald vorhanden -->
+
+## Private Development Initiative – Work in Progress
+
+Aktuell arbeite ich an einem eigenen, technologieübergreifenden Software-Ökosystem mit Schwerpunkten in Full-Stack Development, Business Process Automation, künstlicher Intelligenz, Systemintegration und digitalen Unternehmenslösungen.
+
+Dabei beschäftige ich mich projektbezogen mit Technologien wie Python, JavaScript, TypeScript, HTML, CSS, SQL, PowerShell sowie modernen API-, Cloud- und Datenbankarchitekturen.
+
+Mein Entwicklungsansatz verbindet operative Prozessexpertise mit modularer Softwarearchitektur, anspruchsvollem UI/UX-Design, Security by Design, verbindlichen Coding-Standards und systematischer Qualitätssicherung.
+
+## Kontakt
+
+Anfragen zu Digitalisierung, Prozessautomatisierung und Supply-Chain-Transformation gern per E-Mail: 
+
+</details>
+
+<details>
+<summary><b>🇬🇧 English</b></summary>
+
+<br>
+
+**Operations meets software.**
+20+ years of responsibility for operations, processes and customer business in logistics, supply chain and aviation – now with my own technical execution.
+
+## At a glance
+
+| | |
+|---|---|
+| **Focus** | Operations, supply chain and aviation – at the interface with software and process automation |
+| **Responsibility** | Business-unit and customer business · KPIs, budget and capacity · process ownership · transformations and system rollouts |
+| **Industries** | Automotive · Consumer Products · Aviation · Retail · Hospitality |
+| **Systems** | SAP · AS400 · Navision · MOBISYS · Airport Manager |
+| **Languages** | German · English · Turkish |
+
+## My approach
+
+I see an operation as one connected system: a decision at one point changes workload, risk and timing somewhere else. My job has always been to steer these dependencies – to bring a business unit’s customer business, processes, KPIs, budget and quality into balance and to develop it sustainably.
+
+Before settling on a solution, I ask four questions:
+
+> **What actually happens in reality?**
+> **What depends on what?**
+> **Where does friction emerge?**
+> **Which controls make the result repeatable?**
+
+To me, technology is a means of controllability: it makes processes transparent, measurable and repeatable. That is why I am now building the technical side myself.
+
+## Tech stack
+
+**Used on a project basis**
+
+![HTML, CSS, JavaScript, TypeScript, Python, PowerShell, Git, GitHub](https://skillicons.dev/icons?i=html,css,js,ts,py,powershell,git,github)
+
+Also: SQL as well as API, cloud and database architectures
+
+**Building up**
+
+![Angular, React, Django](https://skillicons.dev/icons?i=angular,react,django)
+
+## Projects
+
+| Project | What it is | Tech |
+|---|---|---|
+| [**Pokédex**](https://github.com/berk-dev385/Pokedex) | Frontend project from my training: a Pokédex web app | JavaScript |
+
+## Private Development Initiative – Work in Progress
+
+I am currently working on my own cross-technology software ecosystem, with a focus on full-stack development, business process automation, artificial intelligence, system integration and digital enterprise solutions.
+
+On a project basis, I work with technologies such as Python, JavaScript, TypeScript, HTML, CSS, SQL and PowerShell, as well as modern API, cloud and database architectures.
+
+My development approach combines operational process expertise with modular software architecture, demanding UI/UX design, security by design, binding coding standards and systematic quality assurance.
+
+## Contact
+
+Enquiries about digitalization, process automation and supply chain transformation are welcome by email: 
+
+</details>
+
+<details>
+<summary><b>🇹🇷 Türkçe</b></summary>
+
+<br>
+
+**Operasyon yazılımla buluşuyor.**
+Lojistik, tedarik zinciri ve havacılıkta operasyon, süreçler ve müşteri işi üzerinde 20 yılı aşkın sorumluluk – şimdi kendi teknik uygulamamla.
+
+## Bir bakışta
+
+| | |
+|---|---|
+| **Odak** | Operasyon, tedarik zinciri ve havacılık – yazılım ve süreç otomasyonuyla kesişim noktasında |
+| **Sorumluluk** | Birim ve müşteri işi · KPI’lar, bütçe ve kapasite · süreç sahipliği · dönüşümler ve sistem devreye alma |
+| **Sektörler** | Otomotiv · Tüketici ürünleri · Havacılık · Perakende · Konaklama |
+| **Sistemler** | SAP · AS400 · Navision · MOBISYS · Airport Manager |
+| **Diller** | Almanca · İngilizce · Türkçe |
+
+## Yaklaşımım
+
+Bir operasyonu birbirine bağlı tek bir sistem olarak görüyorum: Bir noktadaki karar, başka bir noktadaki iş yükünü, riski ve zamanlamayı değiştirir. Görevim hep bu bağımlılıkları yönetmek oldu – bir birimin müşteri işini, süreçlerini, KPI’larını, bütçesini ve kalitesini dengeye getirmek ve onu sürdürülebilir biçimde geliştirmek.
+
+Bir çözüme karar vermeden önce dört soru sorarım:
+
+> **Gerçekte ne oluyor?**
+> **Ne neye bağlı?**
+> **Sürtünme nerede ortaya çıkıyor?**
+> **Hangi kontroller sonucu tekrarlanabilir kılıyor?**
+
+Teknoloji benim için kontrol edilebilirliğin aracıdır: Süreçleri şeffaf, ölçülebilir ve tekrarlanabilir kılar. Bu yüzden teknik tarafı artık kendim inşa ediyorum.
+
+## Teknoloji yığını
+
+**Projeye bağlı olarak kullandıklarım**
+
+![HTML, CSS, JavaScript, TypeScript, Python, PowerShell, Git, GitHub](https://skillicons.dev/icons?i=html,css,js,ts,py,powershell,git,github)
+
+Ayrıca: SQL ile API, bulut ve veritabanı mimarileri
+
+**Geliştirmekte olduklarım**
+
+![Angular, React, Django](https://skillicons.dev/icons?i=angular,react,django)
+
+## Projeler
+
+| Proje | Ne hakkında | Teknoloji |
+|---|---|---|
+| [**Pokédex**](https://github.com/berk-dev385/Pokedex) | Eğitimimden bir ön yüz projesi: Pokédex web uygulaması | JavaScript |
+
+## Private Development Initiative – Devam Eden Çalışma
+
+Şu anda; full-stack geliştirme, iş süreçleri otomasyonu, yapay zekâ, sistem entegrasyonu ve dijital kurumsal çözümler odağında, teknolojiler arası kendi yazılım ekosistemim üzerinde çalışıyorum.
+
+Projeye bağlı olarak Python, JavaScript, TypeScript, HTML, CSS, SQL ve PowerShell gibi teknolojilerle, ayrıca modern API, bulut ve veritabanı mimarileriyle çalışıyorum.
+
+Geliştirme yaklaşımım, operasyonel süreç uzmanlığını modüler yazılım mimarisi, üst düzey UI/UX tasarımı, tasarımdan itibaren güvenlik (security by design), bağlayıcı kodlama standartları ve sistematik kalite güvencesiyle birleştirir.
+
+## İletişim
+
+Dijitalleşme, süreç otomasyonu ve tedarik zinciri dönüşümü konusundaki talepler için e-posta ile ulaşabilirsiniz: 
+
+</details>
+
+---
+
+<div align="center">
 
 *Intelligence is nothing without control.*
 
-
+</div>
