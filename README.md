@@ -6,8 +6,6 @@
 
 **Operations · Digitalisierung · Software**
 
-[![E-Mail](https://img.shields.io/badge/E--Mail-berk.mustafa%40outlook.de-374151?style=for-the-badge)](mailto:berk.mustafa@outlook.de)
-
 </div>
 
 <details open>
