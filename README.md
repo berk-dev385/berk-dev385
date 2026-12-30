@@ -2,11 +2,11 @@
   <img src="./assets/berk.svg" width="100%" alt="berk-dev385 — Understand the system. Build the future.">
 </p>
 
-<p><a href="https://github.com/user-attachments/assets/%6671237d8-8852-4413-9392-892f8666994e" target="_blank" rel="noopener noreferrer"><img src="./assets/play.svg" alt="Play · Angular Momentum" width="286" height="42"></a></p>
+<p><picture><source media="all" srcset="./assets/play.svg"><img src="https://github.com/user-attachments/assets/%6671237d8-8852-4413-9392-892f8666994e" alt="Play · Angular Momentum" width="286" height="42"></picture></p>
 
 <img src="./assets/motto.svg" width="640" alt="intelligence is nothing without control">
 
-[![YouTube · @dev.berk385](./assets/youtube.svg)](https://www.youtube.com/@dev.berk385) &nbsp; [![Instagram · @xx\_\_385\_\_xx](./assets/instagram.svg)](https://www.instagram.com/xx__385__xx/) &nbsp; [![WhatsApp · @berk.dev385](./assets/whatsapp.svg)](https://wa.me/berk.dev385) &nbsp; [![E-Mail schreiben](./assets/email.svg)](mailto:dev.berk385@gmail.com)
+<a href="https://www.youtube.com/@dev.berk385"><img width="211" src="./assets/youtube.svg" alt="YouTube · @dev.berk385"></a>  <a href="https://www.instagram.com/xx__385__xx/"><img width="232" src="./assets/instagram.svg" alt="Instagram · @xx__385__xx"></a>  <a href="https://wa.me/berk.dev385"><img width="230" src="./assets/whatsapp.svg" alt="WhatsApp · @berk.dev385"></a>  <a href="mailto:dev.berk385@gmail.com"><img width="119" src="./assets/email.svg" alt="E-Mail schreiben"></a>
 
 <details>
 <summary><strong>Logistics</strong></summary>
