@@ -5,7 +5,11 @@
 <details>
 <summary><picture><source media="all" srcset="./assets/play.svg"><img src="./assets/play.svg" alt="Play · Angular Momentum" width="286" height="42" align="middle"></picture></summary>
 
-<video controls width="300" height="200" src="https://github.com/user-attachments/assets/f71237d8-8852-4413-9392-892f8666994e"></video>
+<table><tr><td width="216">
+
+https://github.com/user-attachments/assets/f71237d8-8852-4413-9392-892f8666994e
+
+</td></tr></table>
 
 </details>
 
