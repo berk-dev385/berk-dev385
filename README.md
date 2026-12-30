@@ -3,7 +3,7 @@
 </p>
 
 <details>
-<summary><a><img src="./assets/play.svg" alt="Angular Momentum · Player öffnen" width="286" height="42" align="middle"></a></summary>
+<summary><strong>♫ &nbsp; Angular Momentum</strong> &nbsp; · &nbsp; 120 BPM &nbsp; · &nbsp; 04:33</summary>
 
 https://github.com/user-attachments/assets/f71237d8-8852-4413-9392-892f8666994e
 
