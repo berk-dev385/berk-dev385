@@ -3,7 +3,7 @@
 </p>
 
 <details>
-<summary><img src="./assets/play.svg" alt="Angular Momentum · Player öffnen" width="286" height="42" align="middle"></summary>
+<summary><a><img src="./assets/play.svg" alt="Angular Momentum · Player öffnen" width="286" height="42" align="middle"></a></summary>
 
 https://github.com/user-attachments/assets/f71237d8-8852-4413-9392-892f8666994e
 
