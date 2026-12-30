@@ -2,7 +2,12 @@
   <img src="./assets/berk.svg" width="100%" alt="berk-dev385 — Understand the system. Build the future.">
 </p>
 
-<p><picture><source media="all" srcset="./assets/play.svg"><img src="https://github.com/user-attachments/assets/%6671237d8-8852-4413-9392-892f8666994e" alt="Play · Angular Momentum" width="286" height="42"></picture></p>
+<details>
+<summary><picture><source media="all" srcset="./assets/play.svg"><img src="./assets/play.svg" alt="Play · Angular Momentum" width="286" height="42" align="middle"></picture></summary>
+
+<video controls width="300" height="200" src="https://github.com/user-attachments/assets/f71237d8-8852-4413-9392-892f8666994e"></video>
+
+</details>
 
 <img src="./assets/motto.svg" width="640" alt="intelligence is nothing without control">
 
