@@ -7,14 +7,9 @@
 [![YouTube · @dev.berk385](./assets/youtube.svg)](https://www.youtube.com/@dev.berk385) &nbsp; [![E-Mail schreiben](./assets/email.svg)](mailto:dev.berk385@gmail.com)
 
 <p align="center">
-  <img src="./assets/systems.svg" width="100%" alt="Logistics · Systems · Control — Förderband, Netzwerk und Regelkreis">
+  <img src="./assets/logistics.svg" width="100%" alt="Logistics — Spot the delay. Keep goods moving.">
 </p>
-
-<details>
-<summary><strong>Obsidian Motion</strong> · Weitere Animationen</summary>
 
 <p align="center">
-  <img src="./assets/motion.svg" width="100%" alt="Flight Path · Merge · Orbit — Flugroute, zusammenlaufende Entwicklungszweige und Umlaufbahnen">
+  <img src="./assets/software.svg" width="100%" alt="Software — Test each change. Keep releases stable.">
 </p>
-
-</details>
