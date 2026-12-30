@@ -2,6 +2,8 @@
   <img src="./assets/berk.svg" width="100%" alt="berk-dev385 — Understand the system. Build the future.">
 </p>
 
+<video src="https://github.com/user-attachments/assets/f71237d8-8852-4413-9392-892f8666994e" width="320" height="64" controls autoplay playsinline title="Angular Momentum · 120 BPM"></video>
+
 <img src="./assets/motto.svg" width="640" alt="intelligence is nothing without control">
 
 [![YouTube · @dev.berk385](./assets/youtube.svg)](https://www.youtube.com/@dev.berk385) &nbsp; [![E-Mail schreiben](./assets/email.svg)](mailto:dev.berk385@gmail.com)
@@ -48,14 +50,5 @@
 <p align="center">
   <img src="./assets/simulation.svg" width="100%" alt="Simulation — Change one input. Trace the impact.">
 </p>
-
-</details>
-
-<details>
-<summary><strong>Coding Session</strong> · #08 Angular Momentum</summary>
-
-**120 BPM** · 04:33 · dev.berk385
-
-https://github.com/user-attachments/assets/f71237d8-8852-4413-9392-892f8666994e
 
 </details>
