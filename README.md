@@ -1,7 +1,3 @@
-
-
-https://github.com/user-attachments/assets/f71237d8-8852-4413-9392-892f8666994e
-
 <p align="center">
   <img src="./assets/berk.svg" width="100%" alt="berk-dev385 — Understand the system. Build the future.">
 </p>
@@ -52,5 +48,14 @@ https://github.com/user-attachments/assets/f71237d8-8852-4413-9392-892f8666994e
 <p align="center">
   <img src="./assets/simulation.svg" width="100%" alt="Simulation — Change one input. Trace the impact.">
 </p>
+
+</details>
+
+<details>
+<summary><strong>Coding Session</strong> · #08 Angular Momentum</summary>
+
+**120 BPM** · 04:33 · dev.berk385
+
+https://github.com/user-attachments/assets/f71237d8-8852-4413-9392-892f8666994e
 
 </details>
