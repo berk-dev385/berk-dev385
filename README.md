@@ -2,16 +2,11 @@
   <img src="./assets/berk.svg" width="100%" alt="berk-dev385 — Understand the system. Build the future.">
 </p>
 
-<details>
-<summary><strong>♫ &nbsp; Angular Momentum</strong> &nbsp; · &nbsp; 120 BPM &nbsp; · &nbsp; 04:33</summary>
-
-https://github.com/user-attachments/assets/f71237d8-8852-4413-9392-892f8666994e
-
-</details>
+<p><a href="https://github.com/user-attachments/assets/%6671237d8-8852-4413-9392-892f8666994e" target="_blank" rel="noopener noreferrer"><img src="./assets/play.svg" alt="Play · Angular Momentum" width="286" height="42"></a></p>
 
 <img src="./assets/motto.svg" width="640" alt="intelligence is nothing without control">
 
-[![YouTube · @dev.berk385](./assets/youtube.svg)](https://www.youtube.com/@dev.berk385) &nbsp; [![Instagram · @xx\_\_385\_\_xx](./assets/instagram.svg)](https://www.instagram.com/xx__385__xx/) &nbsp; [![E-Mail schreiben](./assets/email.svg)](mailto:dev.berk385@gmail.com)
+[![YouTube · @dev.berk385](./assets/youtube.svg)](https://www.youtube.com/@dev.berk385) &nbsp; [![Instagram · @xx\_\_385\_\_xx](./assets/instagram.svg)](https://www.instagram.com/xx__385__xx/) &nbsp; [![WhatsApp · @berk.dev385](./assets/whatsapp.svg)](https://wa.me/berk.dev385) &nbsp; [![E-Mail schreiben](./assets/email.svg)](mailto:dev.berk385@gmail.com)
 
 <details>
 <summary><strong>Logistics</strong></summary>
