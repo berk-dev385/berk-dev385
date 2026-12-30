@@ -3,7 +3,7 @@
 </p>
 
 <details>
-<summary><picture><source media="all" srcset="./assets/play.svg"><img src="./assets/play.svg" alt="Play · Angular Momentum" width="286" height="42" align="middle"></picture></summary>
+<summary><picture><source media="all" srcset="./assets/play.svg"><img src="./assets/play.svg" alt="Play · Angular Momentum" width="286" height="42" align="middle"></picture> &nbsp; <a href="https://github.com/user-attachments/assets/%6671237d8-8852-4413-9392-892f8666994e" title="Strg + Klick · Neuer Tab">↗</a></summary>
 
 <table><tr><td width="216">
 
