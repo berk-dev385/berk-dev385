@@ -2,11 +2,16 @@
   <img src="./assets/berk.svg" width="100%" alt="berk-dev385 — Understand the system. Build the future.">
 </p>
 
-<p><video controls width="320" height="64" src="https://github.com/user-attachments/assets/%6671237d8-8852-4413-9392-892f8666994e" title="Angular Momentum · 120 BPM"></video></p>
+<details>
+<summary><img src="./assets/play.svg" alt="Angular Momentum · Player öffnen" width="286" height="42" align="middle"></summary>
+
+https://github.com/user-attachments/assets/f71237d8-8852-4413-9392-892f8666994e
+
+</details>
 
 <img src="./assets/motto.svg" width="640" alt="intelligence is nothing without control">
 
-[![YouTube · @dev.berk385](./assets/youtube.svg)](https://www.youtube.com/@dev.berk385) &nbsp; [![E-Mail schreiben](./assets/email.svg)](mailto:dev.berk385@gmail.com)
+[![YouTube · @dev.berk385](./assets/youtube.svg)](https://www.youtube.com/@dev.berk385) &nbsp; [![Instagram · @xx\_\_385\_\_xx](./assets/instagram.svg)](https://www.instagram.com/xx__385__xx/) &nbsp; [![E-Mail schreiben](./assets/email.svg)](mailto:dev.berk385@gmail.com)
 
 <details>
 <summary><strong>Logistics</strong></summary>
