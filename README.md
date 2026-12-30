@@ -2,7 +2,7 @@
   <img src="./assets/berk.svg" width="100%" alt="berk-dev385 — Understand the system. Build the future.">
 </p>
 
-<p><video width="320" height="64" controls autoplay playsinline title="Angular Momentum · 120 BPM"><source src="https://github.com/user-attachments/assets/f71237d8-8852-4413-9392-892f8666994e" type="video/mp4"></video></p>
+[![Play · Angular Momentum](./assets/play.svg)](https://github.com/user-attachments/assets/f71237d8-8852-4413-9392-892f8666994e)
 
 <img src="./assets/motto.svg" width="640" alt="intelligence is nothing without control">
 
